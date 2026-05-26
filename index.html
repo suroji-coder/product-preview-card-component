@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Product preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background-color: hsl(30, 38%, 92%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      min-height:  100vh;
+      font-family:  "Montserrat", sans-serif;
+    }
+    .card {
+      background-color: hsl(0, 0%, 100%);
+      max-width: 22rem;
+      display: flex;
+      flex-direction: column;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+    picture img {
+      display: block;
+      width: 100%;
+      object-fit: cover;
+    }
+    .content {
+      display: flex;
+      flex-direction: column;
+      padding: 1rem;
+      
+    }
+    header {
+      padding: 1rem
+    }
+    header p {
+      text-transform: uppercase;
+      letter-spacing: 0.3rem;
+      font-size: 0.8rem;
+    }
+    h1 {
+      color: hsl(212, 21%, 14%);
+      font-family: "Fraunces", serif ;
+      margin: 1rem 0;
+      line-height: 1;
+    }
+    p {
+      color: hsl(228, 12%, 48%);
+      line-height: 1.6rem;
+    }
+    .price {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .current_price {
+      color: hsl(158, 36%, 37%);
+      font-family: "Fraunces", serif ;
+      font-size: 2rem;
+    }
+    .old_price {
+      text-decoration: line-through;
+      color: hsl(228, 12%, 48%);
+    }
+    button {
+      background-color: hsl(158, 36%, 37%);
+      margin: 1rem;
+      padding: 1rem;
+      border: none;
+      border-radius: 12px;
+      font-size: 1.2rem;
+      color: hsl(0, 0%, 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem;
+    }
+    button img {
+      width: 1rem;
+      height: 1rem;
+    }
+    button:hover {
+      background-color: hsl(158, 42%, 18%);
+      cursor: pointer;
+    }
+    @media  (min-width: 48rem) {
+      .card {
+        flex-direction: row;
+        max-width: 40rem;
+      }
+      .content {
+        width: 50%;
+        flex-direction: column;
+      }
+      .image_container {
+        width: 50%; 
+      }
+      .image_container img {
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+      
+    
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <picture class="image_container">
+        <source media="(min-width: 48rem)" srcset="./images/image-product-desktop.jpg">
+        <img src="./images/image-product-mobile.jpg" alt="Gabrielle Essence Eau De Parfum bottle">
+      </picture>
+        <section class="content">
+            <header>
+             <p>Perfume</p>
+             <h1>Gabrielle Essence Eau De Parfum</h1>
+            </header>
+            <p class="description">
+               A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+                Perfumer-Creator for the House of CHANEL.
+            </p>
+            <div class="price">
+               <span class="current_price">$149.99</span>
+                    <span class="old_price">$169.99</span>
+             </div>
+             <button><img src="./images/icon-cart.svg">Add to cart</button>
+       </section>    
+    </article>
+    
+  </main>
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Surojit paul</a>.
+  </footer>
+</body>
+</html>
